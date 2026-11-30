@@ -127,8 +127,8 @@ bool PCMSoundPlayer::onEvent(ListenerObject eventFirer, uint16 eventCode)
 #endif
 			if(!playing)
 			{
-				PCMSoundPlayer::stop();
 				PCMSoundPlayer::fireEvent(this, kEventSoundFinished);
+				PCMSoundPlayer::stop();
 			}
 
 			return playing;
