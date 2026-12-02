@@ -71,7 +71,7 @@ static bool PCMSoundPlayer::playSound(const PCMSoundSpec* pcmSoundSpec, Listener
 
 		_timerConfiguration = Timer::getConfiguration();
 
-		PCMSoundPlayer::configureSoundSources();
+		PCMSoundPlayer::resetSoundSources();
 		Timer::setConfiguration(pcmSoundSpec->timerConfiguration);
 		Timer::addEventListener(Timer::getInstance(), ListenerObject::safeCast(pcmSoundPlayer), kEventTimerInterrupt);
 		DisplayUnit::enableMultiplexedInterrupts(kVIPOnlyNonVIPMultiplexedInterrupts);
@@ -97,6 +97,7 @@ static void PCMSoundPlayer::stop()
 	Timer::setConfiguration(_timerConfiguration);
 	Timer::removeEventListener(Timer::getInstance(), ListenerObject::safeCast(pcmSoundPlayer), kEventTimerInterrupt);
 	PCMSoundPlayer::removeAllEventListeners(pcmSoundPlayer);
+	PCMSoundPlayer::resetSoundSources();
 
 #ifdef __PROFILE_PCM_PLAYBACK
 	FrameRate::removeEventListener(FrameRate::getInstance(), ListenerObject::safeCast(PCMSoundPlayer::getInstance()), kEventFramerateReady);
@@ -210,7 +211,7 @@ static bool PCMSoundPlayer::update(uint32 elapsedMicroseconds)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-static void PCMSoundPlayer::configureSoundSources()
+static void PCMSoundPlayer::resetSoundSources()
 {
 	__SSTOP = 0x01;
 
