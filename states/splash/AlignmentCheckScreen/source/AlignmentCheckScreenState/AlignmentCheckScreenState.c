@@ -30,7 +30,7 @@ extern StageROMSpec AlignmentCheckScreenStage;
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AlignmentCheckScreenState::enter(void* owner)
+void AlignmentCheckScreenState::enter(ListenerObject owner)
 {
 	Base::enter(this, owner);
 

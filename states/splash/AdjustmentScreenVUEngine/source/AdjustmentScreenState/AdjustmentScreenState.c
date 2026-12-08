@@ -110,7 +110,7 @@ static void AdjustmentScreenState::rhombusEmitterPostProcessingEffect(Entity ent
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AdjustmentScreenState::enter(void* owner)
+void AdjustmentScreenState::enter(ListenerObject owner)
 {
 	Base::enter(this, owner);
 
@@ -124,7 +124,7 @@ void AdjustmentScreenState::enter(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AdjustmentScreenState::exit(void* owner)
+void AdjustmentScreenState::exit(ListenerObject owner)
 {
 	// Reset low power indicator position
 	AdjustmentScreenState::resetLowPowerIndicatorPosition(this);
@@ -134,7 +134,7 @@ void AdjustmentScreenState::exit(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AdjustmentScreenState::suspend(void* owner)
+void AdjustmentScreenState::suspend(ListenerObject owner)
 {
 	Base::suspend(this, owner);
 
@@ -144,7 +144,7 @@ void AdjustmentScreenState::suspend(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AdjustmentScreenState::resume(void* owner)
+void AdjustmentScreenState::resume(ListenerObject owner)
 {
 	Base::resume(this, owner);
 

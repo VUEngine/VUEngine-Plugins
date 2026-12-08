@@ -69,7 +69,7 @@ bool SplashScreenState::onEvent(ListenerObject eventFirer, uint16 eventCode)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void SplashScreenState::enter(void* owner)
+void SplashScreenState::enter(ListenerObject owner)
 {
 	Base::enter(this, owner);
 
@@ -91,7 +91,7 @@ void SplashScreenState::enter(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void SplashScreenState::exit(void* owner)
+void SplashScreenState::exit(ListenerObject owner)
 {
 	Base::exit(this, owner);
 
@@ -101,7 +101,7 @@ void SplashScreenState::exit(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void SplashScreenState::suspend(void* owner)
+void SplashScreenState::suspend(ListenerObject owner)
 {
 	// Do a fade out effect
 	SplashScreenState::fadeOut(this, __FADE_DELAY);
@@ -111,7 +111,7 @@ void SplashScreenState::suspend(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void SplashScreenState::resume(void* owner)
+void SplashScreenState::resume(ListenerObject owner)
 {
 	Base::resume(this, owner);
 	SplashScreenState::print(this);
@@ -131,7 +131,7 @@ void SplashScreenState::processUserInput(const UserInput* userInput)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-bool SplashScreenState::processMessage(void* owner __attribute__ ((unused)), Telegram telegram __attribute__ ((unused)))
+bool SplashScreenState::processMessage(ListenerObject owner __attribute__ ((unused)), Telegram telegram __attribute__ ((unused)))
 {
 	return false;
 }

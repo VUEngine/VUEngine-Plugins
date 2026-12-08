@@ -22,7 +22,7 @@
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AlignmentCheckBaseGameState::enter(void* owner)
+void AlignmentCheckBaseGameState::enter(ListenerObject owner)
 {
 	Base::enter(this, owner);
 
@@ -32,7 +32,7 @@ void AlignmentCheckBaseGameState::enter(void* owner)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AlignmentCheckBaseGameState::resume(void* owner)
+void AlignmentCheckBaseGameState::resume(ListenerObject owner)
 {
 	Base::resume(this, owner);
 

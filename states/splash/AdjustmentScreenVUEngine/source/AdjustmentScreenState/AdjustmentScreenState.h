@@ -31,19 +31,19 @@ dynamic_singleton class AdjustmentScreenState : SplashScreenState
 
 	/// Prepares the object to enter this state.
 	/// @param owner: Object that is entering in this state
-	override void enter(void* owner);
+	override void enter(ListenerObject owner);
 
 	/// Prepares the object to exit this state.
 	/// @param owner: Object that is exiting this state
-	override void exit(void* owner);
+	override void exit(ListenerObject owner);
 
 	/// Prepares the object to become inactive in this state.
 	/// @param owner: Object that is in this state
-	override void suspend(void* owner);
+	override void suspend(ListenerObject owner);
 
 	/// Prepares the object to become active in this state.
 	/// @param owner: Object that is in this state
-	override void resume(void* owner);
+	override void resume(ListenerObject owner);
 
 	/// Process the provided user input.
 	/// @param userInput: Struct with the current user input information

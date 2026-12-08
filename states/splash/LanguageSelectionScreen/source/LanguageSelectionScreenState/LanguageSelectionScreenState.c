@@ -41,7 +41,7 @@ extern SoundSpec LanguageSelectSoundSpec;
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void LanguageSelectionScreenState::enter(void* owner)
+void LanguageSelectionScreenState::enter(ListenerObject owner)
 {
 	Base::enter(this, owner);
 

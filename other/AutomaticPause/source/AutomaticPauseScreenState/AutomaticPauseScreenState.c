@@ -66,7 +66,7 @@ bool AutomaticPauseScreenState::onEvent(ListenerObject eventFirer, uint16 eventC
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AutomaticPauseScreenState::enter(void* owner __attribute__ ((unused)))
+void AutomaticPauseScreenState::enter(ListenerObject owner __attribute__ ((unused)))
 {
 	Base::enter(this, owner);
 
@@ -121,7 +121,7 @@ void AutomaticPauseScreenState::enter(void* owner __attribute__ ((unused)))
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void AutomaticPauseScreenState::exit(void* owner __attribute__ ((unused)))
+void AutomaticPauseScreenState::exit(ListenerObject owner __attribute__ ((unused)))
 {
 	Base::exit(this, owner);
 }

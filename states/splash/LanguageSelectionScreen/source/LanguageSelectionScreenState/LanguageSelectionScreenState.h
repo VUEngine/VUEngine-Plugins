@@ -46,7 +46,7 @@ dynamic_singleton class LanguageSelectionScreenState: SplashScreenState
 
 	/// Prepares the object to enter this state.
 	/// @param owner: Object that is entering in this state
-	override void enter(void* owner);
+	override void enter(ListenerObject owner);
 
 	/// Process the provided user input.
 	/// @param userInput: Struct with the current user input information

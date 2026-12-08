@@ -41,7 +41,7 @@ enum SplashScreenMessageTypes
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-void PrecautionScreenState::enter(void* owner)
+void PrecautionScreenState::enter(ListenerObject owner)
 {
 	Base::enter(this, owner);
 
@@ -52,12 +52,12 @@ void PrecautionScreenState::enter(void* owner)
 	// Show this screen for at least 2 seconds
 	// As defined by Nintendo in the official development manual (Appendix 1)
 	Keypad::disable();
-	PrecautionScreenState::sendMessageTo(this, (owner), kMessageAllowUserInput, 2000, 0);
+	PrecautionScreenState::sendMessageTo(this, owner, kMessageAllowUserInput, 2000, 0);
 }
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-bool PrecautionScreenState::processMessage(void* owner __attribute__ ((unused)), Telegram telegram)
+bool PrecautionScreenState::processMessage(ListenerObject owner __attribute__ ((unused)), Telegram telegram)
 {
 	switch(Telegram::getMessage(telegram))
 	{

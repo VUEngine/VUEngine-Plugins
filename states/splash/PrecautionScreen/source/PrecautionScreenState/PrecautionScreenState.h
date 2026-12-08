@@ -23,8 +23,8 @@
 dynamic_singleton class PrecautionScreenState : SplashScreenState
 {
 	override void print();
-	override void enter(void* owner);
-	override bool processMessage(void* owner, Telegram telegram);
+	override void enter(ListenerObject owner);
+	override bool processMessage(ListenerObject owner, Telegram telegram);
 }
 
 #endif
