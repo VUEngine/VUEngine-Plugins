@@ -52,12 +52,12 @@ void PrecautionScreenState::enter(ListenerObject owner)
 	// Show this screen for at least 2 seconds
 	// As defined by Nintendo in the official development manual (Appendix 1)
 	Keypad::disable();
-	PrecautionScreenState::sendMessageTo(this, owner, kMessageAllowUserInput, 2000, 0);
+	PrecautionScreenState::sendMessageToSelf(this, kMessageAllowUserInput, 2000, 0);
 }
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-bool PrecautionScreenState::processMessage(ListenerObject owner __attribute__ ((unused)), Telegram telegram)
+bool PrecautionScreenState::handleMessage(Telegram telegram)
 {
 	switch(Telegram::getMessage(telegram))
 	{
@@ -68,7 +68,7 @@ bool PrecautionScreenState::processMessage(ListenerObject owner __attribute__ ((
 		}
 	}
 
-	return false;
+	return Base::handleMessage(this, telegram);
 }
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————

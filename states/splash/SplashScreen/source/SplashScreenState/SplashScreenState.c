@@ -131,13 +131,6 @@ void SplashScreenState::processUserInput(const UserInput* userInput)
 
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
-bool SplashScreenState::processMessage(ListenerObject owner __attribute__ ((unused)), Telegram telegram __attribute__ ((unused)))
-{
-	return false;
-}
-
-//——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
-
 void SplashScreenState::setNextState(GameState nextState)
 {
 	this->nextState = nextState;

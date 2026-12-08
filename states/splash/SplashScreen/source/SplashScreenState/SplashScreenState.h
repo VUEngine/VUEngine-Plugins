@@ -60,11 +60,6 @@ abstract class SplashScreenState : GameState
 	/// @param owner: Object that is in this state
 	override void resume(ListenerObject owner);
 
-	/// Process a Telegram sent to an object that is in this state.
-	/// @param owner: Object that is in this state
-	/// @param telegram: Telegram to process
-	override bool processMessage(ListenerObject owner, Telegram telegram);
-
 	/// Process the provided user input.
 	/// @param userInput: Struct with the current user input information
 	override void processUserInput(const UserInput*  userInput);
